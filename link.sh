@@ -9,4 +9,3 @@ ln -sfn "$HOME/.agents/AGENTS.md" "$HOME/.codex/AGENTS.md"
 ln -sfn "$HOME/.agents/AGENTS.md" "$HOME/.gemini/AGENTS.md"
 
 ln -sfn "$HOME/.agents/skills" "$HOME/.claude/skills"
-ln -sfn "$HOME/.agents/skills" "$HOME/.gemini/config/skills"
