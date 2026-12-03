@@ -1,6 +1,6 @@
 implement a feature.
 
-first branch off from origin/main
+first fetch and branch off from origin/main
 
 if the plan/task is straightforward and simple, and you think i would like it, implement it on the branch. 
 
