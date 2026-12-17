@@ -18,3 +18,7 @@ skill evals in isolation
 ```bash
 claude plugin eval skills/bash --model haiku  # no --effort flag
 ```
+
+## Prompt descriptions:
+- /feature: a quick/easy one off feature
+- /delegate-implementation: use after planning with an agent, and ready to build.
