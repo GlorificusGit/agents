@@ -14,3 +14,5 @@ tmux send -t <session-name> 'some command' Enter # type into it
 ```
 
 remain-on-exit is set to failed
+
+make sure your session name is fairly unique as to not clash with other agents running the same command.
